@@ -1,1 +1,0 @@
-# sls-manager-knowledge-base
